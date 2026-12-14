@@ -2,18 +2,17 @@
   "initialSlug": "001",
   "planetPath": "/planet.webm",
   "animate": true,
-  "defaultTitle": "MSMC |",
+  "defaultTitle": "UNION |",
   "icon": "/faction-logos/msmc.svg",
   "header": {
-    "planet": "Heiligtum-6 'Deep Blue'",
-    "year": "5017u",
-    "system": "Heiligtum",
-    "gate": "Rào Cỏ",
-    "ring": "Annamite",
-    "headerTitle": "Mirrorsmoke",
-    "headerSubtitle": "Mercenary Company",
-    "subheaderTitle": "Contract Work",
-    "subheaderSubtitle": "Sierra-Whiskey-Alpha-Golf"
+    "planet": "Planet Sethan 'Royal Jewel'",
+    "year": "462u",
+    "system": "Sethan System",
+    "affiliation": "Independent",
+    "headerTitle": "UNION Briefing |",
+    "headerSubtitle": "Hummanity's Hope",
+    "subheaderTitle": "Assignment",
+    "subheaderSubtitle": "Irregular Lancer Briefing"
   },
   "pilotSpecialInfo": {}
 }

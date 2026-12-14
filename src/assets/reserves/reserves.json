@@ -1,2 +1,8 @@
-[
+[{
+    "id": "reserve_repair_time",
+    "name": "Repair Time",
+    "type": "Resource",
+    "label": "Resource",
+    "description": "After securing the Courtyard, you will have time to initiate partial repairs."
+  }
 ]

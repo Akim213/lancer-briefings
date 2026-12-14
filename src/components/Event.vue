@@ -35,7 +35,7 @@ export default {
 	},
 	computed: {
 		getPreview() {
-			return this.removeMd(this.event.content).substring(0, 200) + "...";
+			return this.removeMd(this.event.content).substring(0, 70) + "...";
 		},
 	},
 	methods: {

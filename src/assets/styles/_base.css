@@ -9,7 +9,7 @@
 /*-------------------------------------*/
 :root {
 	/* Primary Colors */
-	--primary-color: #7dbbbb;
+	--primary-color: #c53c19;
 	--secondary-color: #161c1dcc;
 	--highlight-hover: rgba(255, 255, 255, 0.3);
 	--highlight-active: rgba(255, 255, 255, 0.1);
@@ -25,8 +25,8 @@
 	--mission-partial: rgba(88, 34, 102, 1);
 	--mission-success: #226662;
 	--mission-failure: rgba(176, 45, 45, 1);
-	--primary-logo: #0C3C40;
-	--secondary-logo: #146464;
+	--primary-logo: #3f400c;
+	--secondary-logo: #00c73caf;
 	/* Pilot Roster Text */
 	--text-pilot-header: rgba(255, 255, 255, 0.67);
 	--text-pilot-value: rgba(255, 255, 255, 0.87);
@@ -35,6 +35,8 @@
 	--text-markdown-p: rgba(255, 255, 255, 0.87);
 	--text-markdown-h1: rgba(255, 255, 255, 0.67);
 	--text-markdown-h2: rgba(255, 255, 255, 0.87);
+	/* Sidebar active color */
+	--primary-sidebar-active: rgb(241, 241, 241);
 
 	/* For Firefox */
 	scrollbar-color: var(--primary-color) transparent !important;
@@ -244,7 +246,7 @@ div.location-info {
 	height: 100;
 }
 
-.location-row #gate {
+.location-row #affiliation {
 	border-left: 1px solid var(--location-separator);
 }
 
@@ -311,7 +313,7 @@ div.location-info {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	background: white;
+	background: var(--primary-sidebar-active);
 	margin-bottom: 1em;
 	text-decoration: none;
 }

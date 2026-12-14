@@ -1,7 +1,7 @@
 <template>
 	<header>
 		<div class="title clipped-x-large-forward">
-			<img class="logo" src="/faction-logos/msmc.svg" />
+			<img class="logo" src="/faction-logos/msmc_red.svg" />
 			<div class="title-container">
 				<div id="title-first-line" class="title-row">
 					<span id="title-header">{{ header.headerTitle }}</span>
@@ -29,14 +29,10 @@
 						<span class="subtitle">{{ header.planet }}</span>
 					</div>
 				</div>
-				<div id="system-gate-ring" class="location-row">
-					<div id="ring">
-						<h4>Ring</h4>
-						<span class="subtitle">{{ header.ring }}</span>
-					</div>
-					<div id="gate">
-						<h4>Gate</h4>
-						<span class="subtitle">{{ header.gate }}</span>
+				<div id="system-affiliation" class="location-row">
+					<div id="affiliation">
+						<h4>Affiliation</h4>
+						<span class="subtitle">{{ header.affiliation }}</span>
 					</div>
 					<div id="system">
 						<h4>System</h4>
