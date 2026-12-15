@@ -10,21 +10,21 @@ export default defineConfig({
     vue({
  template: {
             transformAssetUrls: {
-                base: "./",
                 includeAbsolute: false,
               },
           },
- }),,
+ }),
     vueDevTools(),
     viteCompression({
       algorithm: "brotliCompress",
     }),
   ],
-  resolve: {
+  base: "./",
+/*  resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
     },
-  },
+  },*/
   optimizeDeps: {
     include: [
       "@massif/dustgrave-data",
