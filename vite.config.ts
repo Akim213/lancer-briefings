@@ -19,7 +19,7 @@ export default defineConfig({
       algorithm: "brotliCompress",
     }),
   ],
-  base: "./",
+  base: "lancer-briefings/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
