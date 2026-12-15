@@ -10,17 +10,16 @@ export default defineConfig({
     vue({
  template: {
             transformAssetUrls: {
-                base: null,
+                base: "./",
                 includeAbsolute: false,
               },
           },
- }),
+ }),,
     vueDevTools(),
     viteCompression({
       algorithm: "brotliCompress",
     }),
   ],
-  base: "./",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
