@@ -20,11 +20,11 @@ export default defineConfig({
     }),
   ],
   base: "./",
-/*  resolve: {
+  resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
     },
-  },*/
+  },
   optimizeDeps: {
     include: [
       "@massif/dustgrave-data",
