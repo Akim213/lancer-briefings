@@ -7,7 +7,14 @@ import path from "path";
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
-    vue(),
+    vue({
+ template: {
+            transformAssetUrls: {
+                base: null,
+                includeAbsolute: false,
+              },
+          },
+ }),
     vueDevTools(),
     viteCompression({
       algorithm: "brotliCompress",
